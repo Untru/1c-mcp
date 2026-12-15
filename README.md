@@ -394,6 +394,13 @@ BSL · HTTP (JSON-RPC) · 1С:ERP · ✅ ![stars](https://img.shields.io/github/
 
 Python, JS · stdio · 🔬 ![stars](https://img.shields.io/github/stars/tarasov46/1c-accounting-mcp?style=flat&label=%E2%AD%90)
 
+#### [1c-odata-mcp](https://github.com/evilbruce666/1c-odata-mcp)
+
+**ИИ-ассистент отвечает по данным 1С через штатный OData — без расширений и доработки конфигурации.**
+Деньги и долги, остатки и продажи; в Бухгалтерии 3.0 — проверка закрытия месяца с разбором до документа, акт сверки и налоговый календарь. 95 инструментов (47 на чтение, 48 на запись). По умолчанию только чтение; запись включается двумя настройками и по умолчанию начинается с предпросмотра. Бухгалтерия 3.0 проверена на рабочих базах; в УТ 11.5 чтение — на рабочей базе, запись — на её копии. КА и ERP на живой базе не проверялись. Запуск: `npx -y 1c-odata-mcp`.
+
+TypeScript · stdio, HTTP · Node.js 22+, OData · ✅ ![stars](https://img.shields.io/github/stars/evilbruce666/1c-odata-mcp?style=flat&label=%E2%AD%90)
+
 ### Инфраструктура и DevOps
 
 #### [v8-runner](https://github.com/alkoleft/v8-runner-rust)
